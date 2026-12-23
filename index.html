@@ -38,7 +38,7 @@ button,form{color:var(--tinta)}
 #libro.portada{background:radial-gradient(ellipse at center,#7a4526,#3f2011);color:#f3e6c8;outline:3px double var(--oro);outline-offset:-16px}
 .principal{color:#f8edd2}
 .fotos{justify-content:space-around;align-items:flex-start;gap:20px 12px;margin:20px 0}
-.fotos figure{flex:0 1 230px;max-width:47%;rotate:-2deg;background:#f8f0dc}
+.fotos figure{flex:0 1 230px;max-width:47%;background:#f8f0dc;rotate:-2deg}
 .fotos figure:nth-child(even){rotate:2.5deg;margin-top:28px}
 .fotos figure:only-child{flex-basis:320px;max-width:75%}
 .fotos figure::before{content:"";position:absolute;z-index:1;top:-9px;left:35%;width:30%;height:18px;background:#d9c08acc}
@@ -307,7 +307,7 @@ $("lh").onchange=mesa;
 $("lmas").onclick=()=>{const t=$("lt").value.trim();if(!t)return aviso("Escribe primero el texto.");modo.sel={k:"t",t,c:$("lc").value,x:10,y:10,w:70};modo.objs.push(modo.sel);$("lh").value="mover";$("lw").value=70;aviso("");mesa()};
 $("lt").oninput=()=>{const s=modo.sel;if(s?.k==="t"){s.t=$("lt").value;mesa()}};
 $("lc").oninput=()=>{const s=modo.sel;if(s?.k==="t"&&$("lh").value==="mover"){s.c=$("lc").value;mesa()}};
-$("lw").oninput=()=>{if(modo.sel){modo.sel.w=+$ ("lw").value;mesa()}};
+$("lw").oninput=()=>{if(modo.sel){modo.sel.w=+$("lw").value;mesa()}};
 $("lquitar").onclick=()=>{modo.objs=modo.objs.filter(o=>o!==modo.sel);modo.sel=null;$("lt").value="";mesa()};
 $("ldes").onclick=()=>{modo.trazos.pop();mesa()};
 $("lf").onchange=async ev=>{
