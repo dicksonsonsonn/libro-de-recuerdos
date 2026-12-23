@@ -134,7 +134,7 @@ button,form{color:var(--tinta)}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script>
 // PON AQUÍ TUS DOS DATOS DE SUPABASE (nunca la clave secreta)
-const URL_SB="PEGA_TU_URL", CLAVE_SB="PEGA_TU_CLAVE_PUBLICA";
+const URL_SB="https://zkivepkovbqhgjhuhgxm.supabase.co", CLAVE_SB="sb_publishable_8F_2ods8jpfnzgja53RALA_AeL9OaUB";
 const SB=URL_SB.startsWith("https://")?window.supabase.createClient(URL_SB,CLAVE_SB):null;
 let editor=false,alerta="";
 const ok=r=>{if(r.error)throw r.error;return r.data};
